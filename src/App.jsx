@@ -13,7 +13,7 @@ export default function App() {
   const [message, setMessage] = useState("");
 
   const webhookURL =
-    "https://YOUR_N8N_DOMAIN/webhook/lead-capture"; // 🔴 replace later
+    "http://localhost:5678/webhook/lead-capture"; // 🔴 replace later
 
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value });
